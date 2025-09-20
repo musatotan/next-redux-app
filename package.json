@@ -1,0 +1,42 @@
+{
+  "name": "next-redux-app",
+  "version": "2.0.0",
+  "description": "Create a new Next.js Redux application with TypeScript and domain-driven architecture",
+  "main": "bin/create-app.js",
+  "bin": {
+    "next-redux-app": "./bin/create-app.js"
+  },
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [
+    "next",
+    "nextjs",
+    "redux",
+    "typescript",
+    "template",
+    "cli",
+    "create-app",
+    "boilerplate"
+  ],
+  "author": "Next Redux Template Creator",
+  "license": "MIT",
+  "type": "commonjs",
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/musatotan/next-redux-app.git"
+  },
+  "bugs": {
+    "url": "https://github.com/musatotan/next-redux-app/issues"
+  },
+  "homepage": "https://github.com/musatotan/next-redux-app#readme",
+  "dependencies": {
+    "chalk": "^4.1.2",
+    "fs-extra": "^11.3.2",
+    "inquirer": "^8.2.6",
+    "simple-git": "^3.28.0"
+  }
+}
